@@ -36,6 +36,7 @@ The software video renderer.
   60 s (64 fps, 2.68x real time, 15.6 ms a frame); a 1080p clip: 43 fps with the automatic
   COLORONCOLOR downscale (23 fps with HALFTONE).
 * 230 checks, 0 failure, x86 and x64; Ex_15 runs in `-auto` mode (exit 0).
+* `Ex_16_AudioVisualizer.au3`: the audio read as PCM, a 256-point FFT written in AutoIt, 8 log bands driving physics particles and an animated L-System fractal drawn in a double-buffered DIB - `-auto` exit 0 on the reference clip.
 * `MF_FuzzTest.au3` (new dev tool): 8 evil inputs (empty, text, truncated, corrupted, random,
   header only, mis-named, WAV header only) through `_MF_Open`, `_MF_Probe`, `_MF_RenderOpen`
   and `_MF_PlayOpen`: 34 checks, 0 failure, no crash, x86 and x64. It also documented that

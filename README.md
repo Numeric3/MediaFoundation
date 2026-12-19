@@ -769,6 +769,7 @@ MediaFoundation_v0.5.0/
     examples/Ex_13_Http.au3
     examples/Ex_14_SimplePlayer.au3
     examples/Ex_15_SoftwarePlayer.au3
+    examples/Ex_16_AudioVisualizer.au3
 ```
 
 ## 9. Provided examples (`examples\`)
@@ -790,6 +791,7 @@ MediaFoundation_v0.5.0/
 | `Ex_13_Http.au3` | serves a local clip over HTTP (mini server in a child process), reads it by URL, probes it, writes a PNG | the URL path of `_MF_Open` |
 | `Ex_14_SimplePlayer.au3` | the whole transport of a player window in two UDF calls | `_MF_PlayFile` + `_MF_PlayState` |
 | `Ex_15_SoftwarePlayer.au3` | plays a file with the software renderer and MCI audio: fit/stretch, frame step, snapshot, subtitles drawn over the picture | `_MF_Render*` with full control |
+| `Ex_16_AudioVisualizer.au3` | audio-reactive visualizer: PCM from the reader, a 256-point AutoIt FFT, 8 bands driving physics particles and an animated L-System fractal in a double-buffered DIB | the audio path plus pure-AutoIt DSP and GDI drawing |
 
 They all run **with no argument** on `media/synth.mp4` (or produce
 `examples/ex4_encode.mp4` / `examples/ex5_*`), and accept `-noBox` for console-only output.
