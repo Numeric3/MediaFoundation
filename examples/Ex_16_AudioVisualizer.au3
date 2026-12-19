@@ -386,7 +386,7 @@ Func CreateCanvas()
 	Local $aDib = DllCall("gdi32.dll", "handle", "CreateDIBSection", "handle", $hMemDC, "ptr", DllStructGetPtr($tBmi), "uint", 0, "ptr*", 0, "handle", 0, "dword", 0)
 	If @error Or $aDib[0] = 0 Then Return False
 	$hDIB = $aDib[0]
-	$pBits = $aDib[3]
+	$pBits = $aDib[4] ; DllCall returns every parameter in order: ppvBits is the 4th
 	DllCall("gdi32.dll", "handle", "SelectObject", "handle", $hMemDC, "handle", $hDIB)
 	Return True
 EndFunc   ;==>CreateCanvas
